@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Build output
+snake-game
+*.o
+*.out
+*.exe
+build/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled objects
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Debug
+*.d
+
+# Claude
+.claude/
