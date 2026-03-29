@@ -40,7 +40,11 @@ int main() {
     window.setFramerateLimit(60);
 
     sf::Font font;
+#ifdef _WIN32
+    if (!font.openFromFile("C:\\Windows\\Fonts\\arial.ttf")) return 1;
+#else
     if (!font.openFromFile("/System/Library/Fonts/Geneva.ttf")) return 1;
+#endif
 
     std::mt19937 rng(std::random_device{}());
 
